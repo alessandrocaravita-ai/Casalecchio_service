@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/">
+  <meta charset="UTF-8">
+  <title>Casalecchio Service</title>
+  
+  <style>
+    /* Nasconde il tasto 'Scorciatoie da tastiera' */
+    button[title*="keyboard shortcuts"], 
+    button[title*="Scorciatoie da tastiera"],
+    .gm-style-cc {
+      display: none !important;
+    }
+    
+    /* Impedisce al popup nero di apparire al centro dello schermo */
+    .gm-scrollbar-control, .gm-style-pbc {
+      display: none !important;
+    }
+  </style>
+
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCiP2u0ECwe0aMYfJ-fJoJ6UUV_mSVVlgg&loading=async" async defer></script>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
